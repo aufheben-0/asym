@@ -13,4 +13,4 @@ Requirements: Node.js 26.14.0, npm 11.21.3
 1. npm install
 2. npx wxt zip -b firefox
 
-Output: .output/asymptote-1.0.9-firefox.zip
+Output: .output/asymptote-1.0.10-firefox.zip
